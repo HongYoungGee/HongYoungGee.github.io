@@ -1,5 +1,5 @@
-title: Hong YoungGee | Portfolio
-description: 삼성전자 설비기술연구소 Staff Engineer. FAB 생산성 분석 시스템 개발, 소프트웨어 엔지니어링 및 연구 활동.
+title: Hong YoungGee
+description: 삼성전자 설비기술연구소 Staff Engineer. FAB 설비 Layout 배치 시스템 개발.
 baseurl: ""
 url: https://hongyounggee.github.io/
 github_username: HongYoungGee
@@ -9,7 +9,6 @@ theme: minima
 plugins:
   - jekyll-feed
 
-# Exclude from processing.
 exclude:
   - .sass-cache/
   - .jekyll-cache/
