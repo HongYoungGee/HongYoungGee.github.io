@@ -54,14 +54,13 @@ title: FAB Layout System Development
     <div class="portfolio-section-title"><h2>Experience &amp; Education</h2><span>Career · Research · Achievements</span></div>
     <div class="portfolio-list">
       <article class="portfolio-entry">
-        <div class="portfolio-side"><span class="period">2024 — PRESENT</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Staff Engineer</div></div>
-        <div class="portfolio-main"><h4>FAB 생산성 분석 시스템 개발</h4><ul><li>FAB 생산성 분석 시스템 개발</li></ul></div>
+        <div class="portfolio-side"><span class="period">2024 — PRESENT</span><h3>삼성전자 메모리라인기획그룹</h3><div class="degree">Staff Engineer</div></div>
+        <div class="portfolio-main"><h4>FAB Layout 배치 시스템 개발</h4><ul><li>SW System Architecture 설계</li></ul></div>
       </article>
 
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2019 — 2023</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Engineer</div></div>
-        <div class="portfolio-main"><h4>설비 생산성 분석 시스템 개발</h4><ul>
-          <li>2019–2023 · 설비 생산성 분석 시스템 개발</li>
+        <div class="portfolio-main"><h4>설비 생산성 분석 시스템 MARS 개발</h4><ul>
           <li>2020 · SW Certificate <strong>Expert Programmer</strong> 등급 자격 취득</li>
           <li>2021 · <strong>Code Review Agent</strong> 양성 과정 인증</li>
           <li>2021 · 생산기술연구소 하반기 <strong>Best Reviewer</strong> 수상</li>
@@ -86,10 +85,10 @@ title: FAB Layout System Development
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2013 — 2016</span><h3>한국항공대학교</h3><div class="degree">소프트웨어공학과 학사</div></div>
         <div class="portfolio-main"><h4>Projects &amp; Activities</h4><ul>
-          <li>2015 · 항공대학교 <strong>오디냅스 장학금</strong> 수혜</li>
-          <li>2016 · 종합설계 프로젝트 3등 · <strong>머신러닝 학습을 통한 단어 번역기능 개발</strong> <span class="portfolio-resource">발표자료</span></li>
-          <li>2016 · <strong>Mensa International test</strong> <a href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">결과 확인 ↗</a></li>
-          <li>알고리즘 문제 해결 · <a href="https://www.acmicpc.net/" target="_blank" rel="noopener"><strong>BaekJoon</strong></a></li>
+          <li>항공대학교 <strong>오디냅스 장학금</strong> 수혜</li>
+          <li>종합설계 프로젝트 수상 · <strong>머신러닝 학습을 통한 단어 번역기능 개발</strong> <span class="portfolio-resource">발표자료</span></li>
+          <li><strong>Mensa International test</strong> <a href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">결과 확인 ↗</a></li>
+          <li>알고리즘 400 문제 이상 해결 · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>Github</strong></a></li>
           <li>국가기술자격증 <strong>정보처리기사</strong> 취득</li>
         </ul></div>
       </article>
@@ -97,8 +96,8 @@ title: FAB Layout System Development
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2010 — 2012</span><h3>청담고등학교</h3><div class="degree">High School</div></div>
         <div class="portfolio-main"><h4>Leadership &amp; Early Development</h4><ul>
-          <li>2010 · 1학년 학급회장 <a href="/assets/2010-high-school-student-council-president.jpg" target="_blank" rel="noopener">임명장 보기 ↗</a></li>
-          <li>2012 · 3학년 학급부회장 <span class="portfolio-resource">임명장</span></li>
+          <li>1학년 학급회장 <a href="/assets/2010-high-school-student-council-president.jpg" target="_blank" rel="noopener">임명장 보기 ↗</a></li>
+          <li>3학년 학급부회장 <span class="portfolio-resource">임명장</span></li>
           <li>프로그램 개발 <span class="portfolio-resource">등록증</span></li>
         </ul></div>
       </article>
