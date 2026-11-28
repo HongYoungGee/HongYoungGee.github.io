@@ -4,15 +4,14 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+# Hong YoungGee
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+Staff Engineer at Samsung Electronics, Equipment Technology Research Center.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+I develop software systems for FAB equipment productivity analysis, combining software engineering, data analysis, and practical problem-solving for semiconductor manufacturing.
 
+- **Current focus:** FAB productivity analysis systems
+- **Research background:** Bitcoin de-mixing, blockchain anonymity, and Dark Web profiling
+- **Education:** M.S. in Computer Science, Korea University
 
-[jekyll-organization]: https://github.com/jekyll
+[GitHub](https://github.com/HongYoungGee)
