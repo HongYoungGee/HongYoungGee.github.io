@@ -79,10 +79,10 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
 
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2024 – 현재</span><h3>삼성전자 메모리라인기획그룹</h3><div class="degree">Staff Engineer</div></div>
-        <div class="portfolio-main"><h4>Platform &amp; Infrastructure Engineering</h4><ul>
-          <li><strong>플랫폼 아키텍처 &amp; 엔지니어링</strong> · 확장 가능한 클라우드 네이티브 플랫폼을 설계하고 구축합니다.</li>
-          <li><strong>DevOps &amp; 인프라 자동화</strong> · 배포 효율과 운영 안정성을 높입니다.</li>
-          <li><strong>소프트웨어 &amp; 데이터 플랫폼 개발</strong> · 백엔드 시스템과 분산 데이터 인프라를 구축합니다.</li>
+        <div class="portfolio-main"><h4>FAB 설비 Layout 배치 시스템 개발</h4><ul>
+          <li><strong>Platform Architecture</strong> · Kubernetes 기반 플랫폼 아키텍처와 서비스별 인프라·공통 시스템을 설계·구축하고, API Gateway 및 인증·인가·네트워크 구조를 설계해 서비스 간 일관된 접근·보안 체계를 마련했습니다.</li>
+          <li><strong>Platform Engineering</strong> · CI/CD·GitOps 기반 배포 체계를 구축해 개발·운영 환경과 서비스 배포를 자동화하고, 모니터링·로깅·장애 감지 체계를 구현했습니다.</li>
+          <li><strong>Software &amp; Data Engineering</strong> · Backend API와 서비스 연동 구조를 개발하고, 확장성과 가용성을 고려한 YugabyteDB 데이터 플랫폼 및 업무 애플리케이션 공통 라이브러리·템플릿을 구축했습니다.</li>
           <li>2024 · SVP 신입 입문 과정 멘토(지도선배) 수행</li>
         </ul></div>
       </article>
@@ -90,7 +90,9 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2019 – 2023</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Engineer</div></div>
         <div class="portfolio-main"><h4>설비 생산성 분석 시스템 개발</h4><ul>
-          <li><strong>설비 생산성 분석 소프트웨어 개발</strong> · 삼성반도체 전 설비 데이터를 분석·시각화하는 시스템 개발 및 운영 <span class="portfolio-resource">월 사용자 1,000명+</span></li>
+          <li><strong>설비 생산성 분석 시스템</strong> · 삼성반도체 전 설비 데이터를 분석·시각화하는 시스템을 개발·운영했습니다.</li>
+        </ul><h4 style="margin-top:22px">설비 생산성 분석 소프트웨어 개발</h4><ul>
+          <li><strong>설비 생산성 분석 소프트웨어</strong> · 현업 분석 및 조회 기능을 제공하고 월 사용자 1,000명 이상이 활용하는 시스템을 운영했습니다.</li>
           <li><strong>MS SQL 데이터 처리</strong> · 대용량 데이터를 다루는 다수 조회 기능의 쿼리·인덱스 최적화 및 집계 로직 설계</li>
           <li><strong>DevOps·서버 운영</strong> · 서버 수십 대 운영, Jenkins·GitHub Actions 기반 빌드·배포 자동화, 모니터링 및 장애 대응</li>
           <li>2020 · SW Certificate <strong>Expert Programmer</strong> 등급 취득</li>
@@ -116,7 +118,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
         <div class="portfolio-side"><span class="period">2013 – 2016</span><h3>한국항공대학교</h3><div class="degree">소프트웨어공학과 학사</div></div>
         <div class="portfolio-main"><h4>Projects &amp; Activities</h4><ul>
           <li><strong>Word2vec Architecture Analysis</strong> · 종합설계 프로젝트</li>
-          <li>알고리즘 문제 <strong>400개 해결</strong> · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>BaekJoon / GitHub</strong></a></li>
+          <li>알고리즘 문제 <strong>400+</strong> 해결 · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>BaekJoon / GitHub</strong></a></li>
           <li><strong>오디냅스 장학금</strong> 수혜</li>
           <li><strong>Mensa International</strong> test <a class="portfolio-resource" href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">결과 ↗</a></li>
           <li>국가기술자격증 <strong>정보처리기사</strong> 취득</li>
