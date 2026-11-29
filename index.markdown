@@ -116,7 +116,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2013 – 2016</span><h3>한국항공대학교</h3><div class="degree">소프트웨어공학과 학사</div></div>
         <div class="portfolio-main"><h4>Projects &amp; Activities</h4><ul>
-          <li><strong>Word2vec Architecture Analysis</strong> · 종합설계 프로젝트</li>
+          <li>종합설계 프로젝트 <strong>Word2vec Architecture Analysis</strong> 수상</li>
           <li>알고리즘 문제 <strong>400+</strong> 해결 · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>BaekJoon / GitHub</strong></a></li>
           <li><strong>오디냅스 장학금</strong> 수혜</li>
           <li><strong>Mensa International</strong> test <a class="portfolio-resource" href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">결과 ↗</a></li>
@@ -129,7 +129,6 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
         <div class="portfolio-main"><h4>Leadership &amp; Early Development</h4><ul>
           <li>1학년 학급회장 <a class="portfolio-resource" href="/assets/2010-high-school-student-council-president.jpg" target="_blank" rel="noopener">임명장 ↗</a></li>
           <li>3학년 학급부회장</li>
-          <li>프로그램 개발 및 등록</li>
           <li>2012 · 프로그램 등록 <strong>운리매크로</strong> <span class="portfolio-resource">C-2012-008745</span></li>
         </ul></div>
       </article>
