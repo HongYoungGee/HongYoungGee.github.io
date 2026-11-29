@@ -89,12 +89,14 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
 
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2019 – 2023</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Engineer</div></div>
-        <div class="portfolio-main"><h4>Certifications &amp; Awards</h4><ul>
+        <div class="portfolio-main"><h4>설비 생산성 분석 시스템 개발</h4><ul>
+          <li><strong>설비 생산성 분석 소프트웨어 개발</strong> · 삼성반도체 전 설비 데이터를 분석·시각화하는 시스템 개발 및 운영 <span class="portfolio-resource">월 사용자 1,000명+</span></li>
+          <li><strong>MS SQL 데이터 처리</strong> · 대용량 데이터를 다루는 다수 조회 기능의 쿼리·인덱스 최적화 및 집계 로직 설계</li>
+          <li><strong>DevOps·서버 운영</strong> · 서버 수십 대 운영, Jenkins·GitHub Actions 기반 빌드·배포 자동화, 모니터링 및 장애 대응</li>
           <li>2020 · SW Certificate <strong>Expert Programmer</strong> 등급 취득</li>
           <li>2021 · <strong>Code Review Agent</strong> 양성 과정 인증</li>
           <li>2021 · 생산기술연구소 하반기 <strong>Best Reviewer</strong> 수상</li>
           <li>2022 · SW <strong>Associate Architect</strong> 양성 과정 인증</li>
-          <li>2023 · SVP 선배 양성 과정 수료</li>
         </ul></div>
       </article>
 
@@ -113,11 +115,11 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2013 – 2016</span><h3>한국항공대학교</h3><div class="degree">소프트웨어공학과 학사</div></div>
         <div class="portfolio-main"><h4>Projects &amp; Activities</h4><ul>
+          <li><strong>Word2vec Architecture Analysis</strong> · 종합설계 프로젝트</li>
+          <li>알고리즘 문제 <strong>400개 해결</strong> · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>BaekJoon / GitHub</strong></a></li>
           <li><strong>오디냅스 장학금</strong> 수혜</li>
-          <li>종합설계 프로젝트 수상 · <strong>머신러닝 기반 단어 번역 기능 개발</strong></li>
-          <li>2016 · <strong>Mensa International</strong> 가입 승인 <a class="portfolio-resource" href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">증빙 ↗</a></li>
-          <li>알고리즘 문제 400+ 해결 · <a href="https://github.com/HongYoungGee/Algorithm" target="_blank" rel="noopener"><strong>GitHub</strong></a></li>
-          <li>국가기술자격 <strong>정보처리기사</strong> 취득</li>
+          <li><strong>Mensa International</strong> test <a class="portfolio-resource" href="/assets/2016-mensa-acceptance-notice.pdf" target="_blank" rel="noopener">결과 ↗</a></li>
+          <li>국가기술자격증 <strong>정보처리기사</strong> 취득</li>
         </ul></div>
       </article>
 
@@ -127,6 +129,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
           <li>1학년 학급회장 <a class="portfolio-resource" href="/assets/2010-high-school-student-council-president.jpg" target="_blank" rel="noopener">임명장 ↗</a></li>
           <li>3학년 학급부회장</li>
           <li>프로그램 개발 및 등록</li>
+          <li>2012 · 프로그램 등록 <strong>운리매크로</strong> <span class="portfolio-resource">C-2012-008745</span></li>
         </ul></div>
       </article>
 
