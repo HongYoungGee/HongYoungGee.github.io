@@ -69,8 +69,8 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
 
   <section class="portfolio-hero">
     <div class="portfolio-eyebrow">Samsung Electronics · Staff Engineer</div>
-    <h1>확장 가능한 플랫폼과<br>인프라를 설계하고 구축합니다</h1>
-    <p>클라우드 네이티브 플랫폼, 배포 자동화, 분산 데이터 인프라를 다룹니다.</p>
+    <h1>소프트웨어 기술을 통해 반도체 생산 공정과 설비 운영을 최적화합니다.</h1>
+    <p>데이터 분석 및 시뮬레이션 기술을 활용해 반도체 생산과 설비 운영의 효율을 높이는 시스템을 개발합니다.</p>
   </section>
 
   <section>
