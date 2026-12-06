@@ -80,9 +80,9 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2024 – 현재</span><h3>삼성전자 메모리라인기획그룹</h3><div class="degree">Staff Engineer</div></div>
         <div class="portfolio-main"><h4>FAB 설비 Layout 배치 시스템 개발</h4><ul>
+          <li><strong>FAB Layout 배치 시스템</strong> · 설비의 최적 배치(Layout) 및 공간 활용을 분석·지원하는 시뮬레이션 시스템 개발</li>
           <li><strong>Platform Architecture</strong> · Kubernetes 기반 플랫폼 아키텍처와 서비스별 인프라·공통 시스템 설계·구축. API Gateway, 인증·인가, 네트워크 구조를 설계해 서비스 전반에 일관된 접근·보안 체계 마련</li>
           <li><strong>Platform Engineering</strong> · CI/CD·Argo CD 기반 배포 체계를 구축해 개발·운영 환경과 서비스 배포 자동화. Prometheus·Grafana 모니터링, OpenSearch 로깅, 장애 감지·알림 체계 구현</li>
-          <li><strong>Software &amp; Data Engineering</strong> · Backend API 및 서비스 연동 구조 개발. 확장성과 가용성을 고려한 분산 SQL 데이터베이스 플랫폼 구축, 업무 애플리케이션용 공통 라이브러리·템플릿 제공</li>
           <li>2024 · SVP 신입 입문 과정 멘토(지도선배) 수행</li>
         </ul></div>
       </article>
@@ -90,9 +90,9 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2019 – 2023</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Engineer</div></div>
         <div class="portfolio-main"><h4>설비 생산성 분석 시스템 개발</h4><ul>
-          <li><strong>설비 생산성 분석 시스템</strong> · 삼성반도체 전 설비 데이터를 분석·시각화하는 시스템 개발·운영. 월 사용자 1,000명 이상</li>
-          <li><strong>MS SQL 데이터 처리</strong> · 대용량 데이터를 처리하는 다수 조회 기능의 쿼리·인덱스 최적화 및 집계 로직 설계</li>
-          <li><strong>DevOps·서버 운영</strong> · 수십 대 서버 운영, Jenkins·GitHub Actions 기반 빌드·배포 자동화, 모니터링 및 장애 대응</li>
+          <li><strong>설비 생산성 분석 시스템</strong> · 삼성전자 전 설비 데이터를 수집하여 분석·시각화 시스템 개발·운영 <span class="portfolio-resource">MAU 1000+</span></li>
+          <li><strong>DB SQL 데이터 처리</strong> · 대용량 데이터를 처리하는 다수 조회 기능의 쿼리·인덱스 최적화 및 집계 로직 설계 <span class="portfolio-resource">200TB+</span></li>
+          <li><strong>DevOps·서버 운영</strong> · 약 30대 서버 운영, Jenkins·GitHub Actions 기반 빌드·배포 자동화, 모니터링 및 장애 대응</li>
         </ul><h4 style="margin-top:22px">Certifications &amp; Awards</h4><ul>
           <li>2020 · SW Certificate <strong>Expert Programmer</strong> 등급 취득</li>
           <li>2021 · <strong>Code Review Agent</strong> 양성 과정 인증</li>
