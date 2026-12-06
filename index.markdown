@@ -90,7 +90,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
       <article class="portfolio-entry">
         <div class="portfolio-side"><span class="period">2019 – 2023</span><h3>삼성전자 설비기술연구소</h3><div class="degree">Engineer</div></div>
         <div class="portfolio-main"><h4>설비 생산성 분석 시스템 개발</h4><ul>
-          <li><strong>설비 생산성 분석 시스템</strong> · 삼성전자 전 설비 데이터를 수집하여 분석·시각화 시스템 개발·운영 <span class="portfolio-resource">MAU 1000+</span></li>
+          <li><strong>설비 생산성 분석 시스템</strong> · 삼성전자 전 설비 데이터를 수집하여 분석·시각화 시스템 개발·운영 <span class="portfolio-resource">1,000+ MAU</span></li>
           <li><strong>DB SQL 데이터 처리</strong> · 대용량 데이터를 처리하는 다수 조회 기능의 쿼리·인덱스 최적화 및 집계 로직 설계 <span class="portfolio-resource">200TB+</span></li>
           <li><strong>DevOps·서버 운영</strong> · 약 30대 서버 운영, Jenkins·GitHub Actions 기반 빌드·배포 자동화, 모니터링 및 장애 대응</li>
         </ul><h4 style="margin-top:22px">Certifications &amp; Awards</h4><ul>
