@@ -83,6 +83,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
           <li><strong>FAB Layout 배치 시스템</strong> · 설비의 최적 배치(Layout) 및 공간 활용을 분석·지원하는 시뮬레이션 시스템 개발</li>
           <li><strong>Platform Architecture</strong> · Kubernetes 기반 플랫폼 아키텍처와 서비스별 인프라·공통 시스템 설계·구축. API Gateway, 인증·인가, 네트워크 구조를 설계해 서비스 전반에 일관된 접근·보안 체계 마련</li>
           <li><strong>Platform Engineering</strong> · CI/CD·Argo CD 기반 배포 체계를 구축해 개발·운영 환경과 서비스 배포 자동화. Prometheus·Grafana 모니터링, OpenSearch 로깅, 장애 감지·알림 체계 구현</li>
+          <li>2024 · Staff Engineer 발탁 승격</li>
           <li>2024 · SVP 신입 입문 과정 멘토(지도선배) 수행</li>
         </ul></div>
       </article>
