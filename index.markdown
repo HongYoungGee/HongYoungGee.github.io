@@ -21,7 +21,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
 .portfolio-hero{padding:64px 0 58px}
 .portfolio-eyebrow{font-size:13px;color:var(--accent);font-weight:700}
 .portfolio-hero h1{font-size:clamp(32px,5vw,54px);line-height:1.25;letter-spacing:-.03em;font-weight:750;margin:16px 0 18px;max-width:790px}
-.portfolio-hero p{margin:0;color:var(--muted);font-size:16px;line-height:1.8;max-width:640px}
+.portfolio-hero p{margin:0;color:var(--muted);font-size:16px;line-height:1.8;max-width:900px}
 
 .portfolio-section-title{display:flex;align-items:baseline;gap:16px;margin:0 0 20px}
 .portfolio-section-title h2{font-size:20px;letter-spacing:-.02em;margin:0;font-weight:750}
@@ -69,7 +69,7 @@ description: 삼성전자 Staff Engineer 홍영기의 포트폴리오. 플랫폼
 
   <section class="portfolio-hero">
     <div class="portfolio-eyebrow">Samsung Electronics · Staff Engineer</div>
-    <h1>소프트웨어 기술을 통해 반도체 생산 공정과 설비 운영을 최적화합니다.</h1>
+    <h1>SW 기술을 통해 반도체 생산 공정과 설비 운영을 최적화합니다.</h1>
     <p>데이터 분석 및 시뮬레이션 기술을 활용해 반도체 생산과 설비 운영의 효율을 높이는 시스템을 개발합니다.</p>
   </section>
 
